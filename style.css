@@ -1,0 +1,329 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0b0f14;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 0.5rem;
+    color: #e3e9f2;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    background: #12181f;
+    border-radius: 32px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+    padding: 1rem;
+    border: 1px solid #2a333f;
+}
+
+h1 {
+    font-weight: 500;
+    font-size: 1.8rem;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #d6e2f0;
+    border-bottom: 1px solid #1e2833;
+}
+
+h1 svg {
+    opacity: 0.8;
+}
+
+.badge {
+    font-size: 0.6em;
+    opacity: 0.6;
+    margin-left: auto;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: #0e141b;
+    padding: 1rem 1.5rem;
+    border-radius: 60px;
+    border: 1px solid #25303c;
+    margin-bottom: 0.5rem;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 450;
+    color: #b1c0d3;
+    transition: color 0.2s;
+}
+
+.radio-option:hover {
+    color: #ffffff;
+}
+
+.radio-option input[type="radio"] {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #3e5064;
+    border-radius: 50%;
+    margin: 0;
+    transition: all 0.1s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"]:checked {
+    border-color: #2e9aff;
+    background: #2e9aff;
+    box-shadow: 0 0 8px rgba(46, 154, 255, 0.4);
+}
+
+.radio-option input[type="radio"]:checked::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: #ffffff;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.field {
+    margin-bottom: 1.75rem;
+}
+
+.field label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #9fb0c5;
+    letter-spacing: 0.3px;
+    margin-bottom: 8px;
+}
+
+.field label svg {
+    opacity: 0.6;
+}
+
+textarea {
+    width: 100%;
+    background: #0b1118;
+    border: 1px solid #25313e;
+    border-radius: 18px;
+    padding: 1.2rem 1.4rem;
+    font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #d3e0f0;
+    resize: vertical;
+    min-height: 180px;
+    transition: border 0.2s, box-shadow 0.2s;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #2e9aff;
+    box-shadow: 0 0 0 3px rgba(46, 154, 255, 0.15), inset 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+textarea:disabled {
+    opacity: 0.45;
+    background: #0a0e13;
+    border-color: #1b232d;
+    cursor: not-allowed;
+    color: #6f7e92;
+}
+
+.ip-input {
+    min-height: 100px;
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.input-wrapper textarea {
+    flex-grow: 1;
+}
+
+.btn-clean {
+    height: fit-content;
+    align-self: center;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.flex-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.actions-row {
+    margin-bottom: 1.5rem;
+}
+
+.button-primary {
+    background: #1f6fd0;
+    border: none;
+    border-radius: 60px;
+    padding: 0.9rem 2.2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    color: white;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.1s, box-shadow 0.2s;
+    box-shadow: 0 6px 14px rgba(31, 111, 208, 0.3);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.button-primary:hover {
+    background: #2e7fe6;
+    box-shadow: 0 8px 20px rgba(46, 127, 230, 0.4);
+}
+
+.button-primary:active {
+    transform: scale(0.97);
+    box-shadow: 0 4px 10px rgba(31, 111, 208, 0.4);
+}
+
+.button-secondary {
+    background: transparent;
+    border: 1px solid #2a3848;
+    border-radius: 60px;
+    padding: 0.9rem 1.8rem;
+    font-weight: 500;
+    color: #b8c8de;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.button-secondary:hover {
+    background: #1b232e;
+    border-color: #3b4e63;
+}
+
+.output-area {
+    margin-top: 1.5rem;
+    position: relative;
+}
+
+.output-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.output-header span {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #9fb0c5;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.copy-btn {
+    background: #1c2530;
+    border: 1px solid #2a3848;
+    border-radius: 30px;
+    padding: 6px 16px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #b8c8de;
+    cursor: pointer;
+    transition: all 0.15s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.copy-btn:hover {
+    background: #25313e;
+    border-color: #3b4e63;
+    color: white;
+}
+
+.output-pre {
+    background: #0b1118;
+    border: 1px solid #25313e;
+    border-radius: 18px;
+    padding: 1.2rem 1.4rem;
+    font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #b7cdff;
+    white-space: pre-wrap;
+    word-break: break-all;
+    overflow-x: auto;
+    max-height: 335px;
+    overflow-y: auto;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.output-pre:empty::before {
+    content: "Сгенерированный конфиг появится здесь...";
+    color: #3d4e62;
+    font-style: italic;
+}
+
+.hint {
+    font-size: 0.8rem;
+    color: #5e7288;
+    margin-top: 6px;
+    padding-left: 8px;
+}
+
+.status-msg {
+    font-size: 0.85rem;
+    margin-left: 12px;
+    color: #69b06d;
+}
+
+.scrollable {
+    scrollbar-width: thin;
+    scrollbar-color: #2a3848 #0b1118;
+}
+
+.scrollable::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.scrollable::-webkit-scrollbar-track {
+    background: #0b1118;
+    border-radius: 10px;
+}
+
+.scrollable::-webkit-scrollbar-thumb {
+    background: #2a3848;
+    border-radius: 10px;
+}
+
+.scrollable::-webkit-scrollbar-thumb:hover {
+    background: #3b4e63;
+}
